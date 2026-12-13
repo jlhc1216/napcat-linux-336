@@ -8,6 +8,7 @@ NapCat 4.18.42 是官方最后一个版本，只认到 Linux QQ `3.2.34-53644`�
 
 | 文件 | 说明 |
 | --- | --- |
+| `linuxqq_3.2.36-55539_amd64.deb` | 官方 Linux QQ 安装包原版（未修改），Release 直接下载 |
 | `napcat-3.2.36-x64-patch.zip` | 补丁包：改好的 `napcat.mjs` + 安装说明 + SHA256 |
 | `napcat.mjs` | 打好补丁的 NapCat Shell 主文件（send `6FC9520` / recv `3ACA840`） |
 | `安装说明.md` | 改动内容与用法 |
@@ -27,9 +28,7 @@ NapCat 4.18.42 是官方最后一个版本，只认到 Linux QQ `3.2.34-53644`�
 
 ## 用法
 
-1. 安装官方 Linux QQ `3.2.36-55539`：
-   `https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/005a66c9/linuxqq_3.2.36-55539_amd64.deb`
-   （SHA256 `1fe79bc980a022f9d0770fd89320773f709dbb796bb10abd3b3dd70ccc2453bd`）
+1. 安装官方 Linux QQ `3.2.36-55539`：直接用 Release 里的 `linuxqq_3.2.36-55539_amd64.deb`（原版未改，SHA256 `1fe79bc980a022f9d0770fd89320773f709dbb796bb10abd3b3dd70ccc2453bd`），或从官方 CDN 下载
 2. 用本仓库的 `napcat.mjs` 覆盖 NapCat Shell 里的同名文件
 3. 照原方式启动
 
