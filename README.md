@@ -1,17 +1,31 @@
-# NapCat × Linux QQ 3.2.36-55539 补丁（x64）
+# NapCat 4.18.42 × Linux QQ 3.2.36-55539 整合包（x64）
 
-NapCat 4.18.42 是官方最后一个版本，只认到 Linux QQ `3.2.34-53644`。本仓库提供一份两行兼容数据，把支持范围推到 **Linux QQ 3.2.36-55539（x64）**，并已在真实账号上跑通登录、收消息、发消息和 OneBot 接口。
+NapCat 4.18.42 是官方最后一个版本，只认到 Linux QQ `3.2.34-53644`。这里把它推到 **Linux QQ 3.2.36-55539（x64）**，并已在真实账号上跑通登录、收消息、发消息和 OneBot 接口。
 
-> 没有改任何业务逻辑，只补了版本识别和函数偏移两类数据。非官方补丁，自用分享。QQ 客户端升级后偏移会失效；使用风险自负。
+> 没有改任何业务逻辑，只补了两行兼容数据。非官方补丁，自用分享；QQ 升级后偏移会失效。
 
-## 文件
+## Release 资产
 
 | 文件 | 说明 |
 | --- | --- |
-| `linuxqq_3.2.36-55539_amd64.deb` | 官方 Linux QQ 安装包原版（未修改），Release 直接下载 |
-| `napcat-3.2.36-x64-patch.zip` | 补丁包：改好的 `napcat.mjs` + 安装说明 + SHA256 |
-| `napcat.mjs` | 打好补丁的 NapCat Shell 主文件（send `6FC9520` / recv `3ACA840`） |
-| `安装说明.md` | 改动内容与用法 |
+| `NapCat_4.18.42_LinuxQQ_3.2.36_x64.zip` | 整合包（216 MB）：已打补丁的 NapCat Shell + 腾讯官方 Linux QQ `3.2.36-55539` deb 原版 + 安装说明 + SHA256 |
+
+解压后目录：
+
+```
+NapCat_4.18.42_LinuxQQ_3.2.36_x64/
+├── napcat-shell/                     # NapCat 4.18.42 Shell（napcat.mjs 已打补丁）
+├── linuxqq_3.2.36-55539_amd64.deb    # 官方 QQ 安装包原版，未修改
+├── 安装说明.txt
+└── SHA256.txt
+```
+
+## 仓库内文件
+
+| 文件 | 说明 |
+| --- | --- |
+| `napcat.mjs` | 打好补丁的 Shell 主文件（send `6FC9520` / recv `3ACA840`） |
+| `安装说明.md` | 改动内容、用法与验证 |
 | `测试记录.md` | 实测过程、踩坑与结果 |
 | `SHA256.txt` | `napcat.mjs` 校验值 |
 
@@ -28,9 +42,9 @@ NapCat 4.18.42 是官方最后一个版本，只认到 Linux QQ `3.2.34-53644`�
 
 ## 用法
 
-1. 安装官方 Linux QQ `3.2.36-55539`：直接用 Release 里的 `linuxqq_3.2.36-55539_amd64.deb`（原版未改，SHA256 `1fe79bc980a022f9d0770fd89320773f709dbb796bb10abd3b3dd70ccc2453bd`），或从官方 CDN 下载
-2. 用本仓库的 `napcat.mjs` 覆盖 NapCat Shell 里的同名文件
-3. 照原方式启动
+1. 下载 Release 的整合包并解压
+2. 安装里面的 Linux QQ deb
+3. 按 `安装说明.txt` 把 `napcat-shell/loadNapCat.js` 挂进 QQ，然后启动
 
 ## 验证结果
 
