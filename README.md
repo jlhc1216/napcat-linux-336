@@ -1,10 +1,18 @@
-<p align="center"><img src="assets/hero.png" alt="NapCat Linux QQ" width="100%"></p>
+<p align="center"><img src="assets/hero.gif" alt="NapCat Linux QQ" width="100%"></p>
+
+<div align="center">
+
+### [✦ 进入动态门户](https://jlhc1216.github.io/napcat-linux-336/)
+
+**动画背景 · 滚动入场 · 悬浮联动 · 搜索筛选 · 版本弹窗 · 深浅主题**
+
+</div>
 
 <h1 align="center">NapCat 4.18.42 × Linux QQ 3.2.36-55539</h1>
 <p align="center"><strong>只补两行兼容数据，让官方最后一版 NapCat 走到更新的 Linux QQ。</strong></p>
 
 <p align="center">
-[整合包下载](下载与校验.md) · [安装部署](安装说明.md) · [补丁原理](guides/补丁原理.md) · [测试记录](测试记录.md) · [故障排查](guides/故障排查.md)
+[✨ 动态门户](https://jlhc1216.github.io/napcat-linux-336/) · [整合包下载](下载与校验.md) · [安装部署](安装说明.md) · [补丁原理](guides/补丁原理.md) · [测试记录](测试记录.md) · [故障排查](guides/故障排查.md)
 </p>
 
 > [!WARNING]
@@ -18,7 +26,7 @@
 | 大小 | 215.1 MB（225,529,693 字节） |
 | SHA256 | `b2ee8776b688f5e24b757afa8b2008c064778781b75b33b9ac004caabf71d626` |
 | Release | [v0.1](https://github.com/jlhc1216/napcat-linux-336/releases/tag/v0.1) |
-| 下一步 | [下载与校验](./下载与校验.md) → [安装部署](./安装说明.md) |
+| 下一步 | [动态门户](https://jlhc1216.github.io/napcat-linux-336/) · [下载与校验](./下载与校验.md) → [安装部署](./安装说明.md) |
 
 
 ## 这个仓库解决什么
