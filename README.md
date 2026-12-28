@@ -1,3 +1,13 @@
+<p align="center"><img src="assets/hero-ultra.gif" alt="NapCat Linux QQ · 动态主视觉" width="100%"></p>
+
+<div align="center">
+
+### [✦ 进入动态门户](https://jlhc1216.github.io/napcat-linux-336/)
+
+**动画主视觉 · 粒子背景 · 滚动入场 · 悬浮联动 · 搜索筛选 · 版本弹窗 · 深浅主题**
+
+</div>
+
 # NapCat 4.18.42 × Linux QQ 3.2.36-55539 整合包（x64）
 
 NapCat 4.18.42 是官方最后一个版本，只认到 Linux QQ `3.2.34-53644`。这里把它推到 **Linux QQ 3.2.36-55539（x64）**，并已在真实账号上跑通登录、收消息、发消息和 OneBot 接口。
@@ -58,3 +68,15 @@ NapCat_4.18.42_LinuxQQ_3.2.36_x64/
 - 仅 x64，arm64 未适配
 - 启动日志会出现 `NativePacketClient: 未找到对应版本的偏移数据: 3.2.36-55539-x64`，这是 MoeHoo（packet.json）通道的提示，官方 Linux 版同样存在，不影响主流程
 - QQ 强制升级后补丁失效
+
+## 动态门户与文档地图
+
+| 入口 | 用途 |
+| --- | --- |
+| [✨ 动态门户](https://jlhc1216.github.io/napcat-linux-336/) | 动画主视觉、兼容架构、下载与测试证据 |
+| [下载与校验](./下载与校验.md) | 整合包内容、SHA256 与解压结构 |
+| [补丁原理](./guides/补丁原理.md) | 两行兼容数据与真实函数入口 |
+| [故障排查](./guides/故障排查.md) | 登录、HOME、Hook、OneBot 与版本问题 |
+| [变更与维护](./meta/维护说明.md) | 后续 QQ 升级时的记录与回退 |
+
+> 本项目基于 NapCat 与腾讯 Linux QQ 做个人兼容研究，不代表 NapCat 或腾讯官方发布。相关权利归原作者与公司所有。
